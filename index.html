@@ -1,0 +1,187 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kanishka P — Portfolio</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#2dd4bf;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef6;background:linear-gradient(135deg,#071029 0%, #081427 45%, #07192b 100%);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:110px;height:110px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center}
+    .photo{width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,#334155,#0ea5a4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px}
+    h1{margin:0;font-size:28px;letter-spacing:0.6px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:320px 1fr;gap:24px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+    /* left column */
+    .profile h3{margin-top:0}
+    .section-title{font-size:13px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+    .info-row{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;color:#dfe8f3}
+    .skills .skill{margin-bottom:10px}
+    .bar{height:10px;background:var(--glass);border-radius:999px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#60a5fa);}
+    ul.simple{list-style:none;padding:0;margin:0}
+    ul.simple li{padding:6px 0;border-bottom:1px dashed rgba(255,255,255,0.02)}
+
+    /* right column */
+    .hero{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+    .about{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:16px;border-radius:10px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+    .project-card{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .project-card h4{margin:6px 0 6px}
+    .meta{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.logo{display:none}.container{padding:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo card">
+        <div class="photo">KP</div>
+      </div>
+      <div>
+        <h1>KANISHKA P</h1>
+        <p class="lead">Aspiring B.Tech (IT) student • Seeking internships in Software Development & Web Technologies</p>
+        <p class="lead" style="margin-top:8px">📧 kanishprem359@gmail.com • 📞 88078 25245 • Chennai, India</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- LEFT COLUMN -->
+      <aside>
+        <div class="card profile">
+          <div class="section-title">About</div>
+          <p style="margin-top:6px;color:#cfe6f8">As a diligent college student, I am seeking internship opportunities in IT where I can apply my academic knowledge, learn software development best practices, and contribute to real projects. Passionate about web technologies and collaborative teamwork.</p>
+
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.02);margin:12px 0">
+
+          <div class="section-title">Education</div>
+          <div class="info-row"><strong>B.Tech (IT)</strong><span>GOJAN School of Business (Anna Univ.)</span></div>
+          <div class="info-row"><small>2022 — 2026 (ongoing)</small><span></span></div>
+          <div style="margin-top:8px" class="info-row"><strong>12th</strong><span>R.M.K. Matric — 78%</span></div>
+          <div class="info-row"><strong>10th</strong><span>R.M.K. Matric — 78%</span></div>
+
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.02);margin:12px 0">
+
+          <div class="section-title">Technical Skills</div>
+          <div class="skills">
+            <div class="skill"><div style="display:flex;justify-content:space-between"><span>Python</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+            <div class="skill"><div style="display:flex;justify-content:space-between"><span>Java</span><span>45%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+            <div class="skill"><div style="display:flex;justify-content:space-between"><span>Tools: ChatGPT, Blackbox.ai, Postman, Gemini ai</span></div></div>
+          </div>
+
+          <div>
+
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.02);margin:12px 0">
+
+          <div class="section-title">Non-Technical Skills</div>
+          <ul class="simple">
+            <li>Teamwork & Leadership</li>
+            <li>Communication</li>
+            <li>Fast Learner, Adaptability</li>
+          </ul>
+        
+         
+          <div class="section-title">Achievements & Extra Curricular</div>
+          <ul class="simple">
+            <li>Hockey — Division player</li>
+            <li>Athletics — District player</li>
+            <li>Active participant in college sports events</li>
+          </ul>
+          </div>  
+
+        <div style="margin-top:14px" class="card">
+          <div class="section-title">Contact</div>
+          <p style="margin:6px 0">Email: <a href="mailto:kanishprem359@gmail.com">kanishprem359@gmail.com</a><br/>Phone: 88078 25245<br/>Location: Chennai, India</p>
+          <div style="margin-top:8px" class="section-title">Social</div>
+          <p style="margin:6px 0;color:var(--muted)">Add links to GitHub / LinkedIn / Personal site here.</p>
+        </div>
+      </aside>
+
+      <!-- RIGHT COLUMN -->
+      <main>
+        <div class="card about">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div class="section-title">Objective</div>
+              <p style="margin-top:6px;color:#cfe6f8">I aim to secure an internship in IT to gain hands-on experience, build real-world projects, and grow as a software developer. Motivated to contribute to team projects and improve user-focused web applications.</p>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:12px;color:var(--muted)">Profile Photo</div>
+              <div>
+               <img src="C:\Users\gomug\Downloads\profile.jpg"
+                alt=""
+                 style="width:110px;height:110px;border-radius:12px;background:linear-gradient(135deg,#083344,#0ea5a4);display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;margin-top:8px">
+            </div>
+          </div>
+        </div>
+
+        <section style="margin-top:12px">
+          <div class="section-title">Projects</div>
+          <div class="projects">
+            <article class="project-card">
+              <h4>Public Health Information Portal</h4>
+              <div class="meta">HTML • CSS • JavaScript • Bootstrap</div>
+              <p style="margin-top:8px;color:#dfe8f3">A responsive informational website about public health and healthcare types. Includes a simple login page (single-user demo) and linked internal pages for navigation.</p>
+              <p style="margin-top:8px;font-size:13px;color:var(--muted)"><strong>Role:</strong> Designer & Frontend Developer</p>
+            </article>
+
+            <!-- placeholder for future projects -->
+            <article class="project-card">
+              <h4>Project Name — Coming Soon</h4>
+              <div class="meta">Technologies</div>
+              <p style="margin-top:8px;color:#dfe8f3">Add short descriptions for any additional projects you complete — GitHub links recommended.</p>
+            </article>
+
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <div class="section-title">Certifications</div>
+          <ul class="simple">
+            <li>Internship — Web Tech (MIT Square, London)</li>
+            <li>Internship — Java (DLK Technologies, Chennai)</li>
+            <li>Internship — React.js(Top Tech Developers, Chennai)</li>
+            <li>Internship — MAD (HETA institution, Chennai)</li>
+            <li>IBM Skills — Certified badges</li>
+          </ul>
+        </section>   
+
+        <section style="margin-top:12px">
+          <div class="section-title">Personal details</div>
+          <ul class="simple">
+            <li>Father’s Name: Premkumar G</li>
+            <li>Date of Birth: 01-08-2004</li>
+            <li>Nationality  : Indian</li>
+            <li>Languages    : English, Tamil (speak, read and write).</li>
+          </ul>
+        </section>  
+
+        <section style="margin-top:12px" class="card">
+          <div class="section-title">Declaration</div>
+          <p style="margin-top:6px;color:#cfe6f8">I hereby declare that the information provided above is true to the best of my knowledge and belief.</p>
+          <p style="margin-top:8px;color:var(--muted)">Place: Chennai  </p>
+        </section>
+
+      </main>
+    </div>
+
+    <footer>
+      <div> KANISHKA P</div>
+    </footer>
+  </div>
+</body>
+</html>
+
+
